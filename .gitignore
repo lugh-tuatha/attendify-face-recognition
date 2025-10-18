@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# IDE files (for PyCharm)
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc

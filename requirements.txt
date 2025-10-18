@@ -1,0 +1,17 @@
+pydantic
+fastapi
+uvicorn
+alembic
+psycopg2-binary
+slowapi
+deepface
+python-dotenv
+tf-keras
+python-multipart
+numpy
+httpx
+sqlalchemy
+psycopg2-binary
+opencv-python
+scipy
+httpx
