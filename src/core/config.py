@@ -1,4 +1,8 @@
 import os
+from dotenv import load_dotenv
+
+if os.path.exists(".env"):
+    load_dotenv()
 
 # --- API Settings ---
 NESTJS_BASE_API_URL = os.getenv("NESTJS_BASE_API_URL")

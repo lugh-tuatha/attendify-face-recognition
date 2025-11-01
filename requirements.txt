@@ -1,8 +1,14 @@
+# Core Framework
 fastapi
 uvicorn
+
+# Machine Learning / Face Recognition
 deepface
-python-dotenv
+opencv-python-headless
+tf-keras
 numpy
 scipy
-opencv-python
+
+# HTTP & Utilities
 httpx
+python-dotenv
