@@ -1,12 +1,9 @@
 import os
-from dotenv import load_dotenv
-
-load_dotenv()
 
 # --- API Settings ---
 NESTJS_BASE_API_URL = os.getenv("NESTJS_BASE_API_URL")
-ORGANIZATION_ID = "ff5b99df-656a-4cdd-babb-a0083cfc028f"
+ORGANIZATION_ID = "9d9f4139-ac7d-4aa6-a2ef-bcb941e3ea96"
 
 # --- Face Recognition Model Settings ---
 MODEL_NAME = "Facenet512"
-FACE_MATCH_THRESHOLD = 0.40
+FACE_MATCH_THRESHOLD = 0.4
